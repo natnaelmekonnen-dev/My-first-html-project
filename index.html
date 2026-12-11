@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tells the browser how to read characters on this page. -->
+    <meta charset="UTF-8">
+
+    <!-- Helps the page fit phone, tablet, and computer screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Information about this webpage. -->
+    <meta name="author" content="Your Name">
+    <meta name="description" content="A simple personal task manager for organizing daily tasks.">
+
+    <!-- Text shown on the browser tab. -->
+    <title>TaskFlow - Personal Task Manager</title>
+</head>
+
+<body>
+
+    <!-- A. HEADER AND NAVIGATION -->
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Your personal task manager</p>
+
+        <!-- Navigation links jump to sections on this same page. -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#my-tasks">My Tasks</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <section aria-labelledby="profile-heading">
+            <h2 id="profile-heading">User Profile</h2>
+            <p><strong>Name:</strong> Your Name</p>
+            <p><strong>Role:</strong> Student</p>
+        </section>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- B. DASHBOARD OVERVIEW -->
+        <section id="dashboard" aria-labelledby="dashboard-heading">
+            <h2 id="dashboard-heading">Dashboard Overview</h2>
+            <p>Here is a summary of your tasks.</p>
+
+            <ul>
+                <li><strong>Total Tasks:</strong> 15</li>
+                <li><strong>Completed Tasks:</strong> 7</li>
+                <li><strong>Pending Tasks:</strong> 5</li>
+                <li><strong>Overdue Tasks:</strong> 3</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- C. TASK CREATION FORM -->
+        <section id="create-task" aria-labelledby="create-task-heading">
+            <h2 id="create-task-heading">Create a New Task</h2>
+
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Task information</legend>
+
+                    <p>
+                        <label for="task-title">Task Title:</label><br>
+                        <input type="text" id="task-title" name="task-title"
+                               placeholder="Enter task title" required>
+                    </p>
+
+                    <p>
+                        <label for="task-description">Description:</label><br>
+                        <textarea id="task-description" name="task-description"
+                                  rows="4" cols="40"
+                                  placeholder="Describe your task"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="due-date">Due Date:</label><br>
+                        <input type="date" id="due-date" name="due-date" required>
+                    </p>
+
+                    <p>
+                        <label for="priority">Priority:</label><br>
+                        <select id="priority" name="priority">
+                            <option value="">Choose priority</option>
+                            <option value="low">Low</option>
+                            <option value="medium">Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="category">Category:</label><br>
+                        <select id="category" name="category">
+                            <option value="">Choose category</option>
+                            <option value="personal">Personal</option>
+                            <option value="education">Education</option>
+                            <option value="work">Work</option>
+                            <option value="health">Health</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="status">Status:</label><br>
+                        <select id="status" name="status">
+                            <option value="pending">Pending</option>
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="task-reminder" name="task-reminder">
+                        <label for="task-reminder">Remind me about this task</label>
+                    </p>
+
+                    <button type="submit">Submit Task</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- D. TASK LIST -->
+        <section id="my-tasks" aria-labelledby="my-tasks-heading">
+            <h2 id="my-tasks-heading">My Tasks</h2>
+            <p>Here are five sample tasks. The checkboxes, Edit buttons, and Delete
+               buttons are examples of the page structure; they do not change tasks yet.</p>
+
+            <table border="1">
+                <caption>Sample task list</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Complete</th>
+                        <th scope="col">Task</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Due Date</th>
+                        <th scope="col">Priority</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="checkbox" id="complete-task-1" name="complete-task-1">
+                            <label for="complete-task-1">Done</label></td>
+                        <td>Read HTML notes</td>
+                        <td>Study HTML elements and attributes.</td>
+                        <td>2026-12-13</td>
+                        <td>High</td>
+                        <td>Education</td>
+                        <td>In Progress</td>
+                        <td><button type="button">Edit</button>
+                            <button type="button">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" id="complete-task-2" name="complete-task-2">
+                            <label for="complete-task-2">Done</label></td>
+                        <td>Complete assignment</td>
+                        <td>Finish the management assignment.</td>
+                        <td>2026-12-14</td>
+                        <td>High</td>
+                        <td>Education</td>
+                        <td>Pending</td>
+                        <td><button type="button">Edit</button>
+                            <button type="button">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" id="complete-task-3" name="complete-task-3">
+                            <label for="complete-task-3">Done</label></td>
+                        <td>Exercise</td>
+                        <td>Go for a 30-minute walk.</td>
+                        <td>2026-12-12</td>
+                        <td>Medium</td>
+                        <td>Health</td>
+                        <td>Pending</td>
+                        <td><button type="button">Edit</button>
+                            <button type="button">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" id="complete-task-4" name="complete-task-4">
+                            <label for="complete-task-4">Done</label></td>
+                        <td>Organize study desk</td>
+                        <td>Arrange books and study materials.</td>
+                        <td>2026-12-15</td>
+                        <td>Low</td>
+                        <td>Personal</td>
+                        <td>Pending</td>
+                        <td><button type="button">Edit</button>
+                            <button type="button">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" id="complete-task-5" name="complete-task-5">
+                            <label for="complete-task-5">Done</label></td>
+                        <td>Prepare project outline</td>
+                        <td>Write the main points for the project.</td>
+                        <td>2026-12-16</td>
+                        <td>Medium</td>
+                        <td>Work</td>
+                        <td>In Progress</td>
+                        <td><button type="button">Edit</button>
+                            <button type="button">Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- E. TASK CATEGORIES -->
+        <section id="categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading">Task Categories</h2>
+
+            <article>
+                <h3>Personal</h3>
+                <p>Daily activities and personal responsibilities.</p>
+                <p><em>Example:</em> Organize your room.</p>
+            </article>
+
+            <article>
+                <h3>Education</h3>
+                <p>Assignments, studying, and academic activities.</p>
+                <p><em>Example:</em> Revise HTML lessons.</p>
+            </article>
+
+            <article>
+                <h3>Work</h3>
+                <p>Professional tasks and work-related responsibilities.</p>
+                <p><em>Example:</em> Prepare a project report.</p>
+            </article>
+
+            <article>
+                <h3>Health</h3>
+                <p>Exercise, fitness, and health-related activities.</p>
+                <p><em>Example:</em> Go for a walk.</p>
+            </article>
+
+            <article>
+                <h3>Other</h3>
+                <p>Activities that do not belong to the categories above.</p>
+                <p><em>Example:</em> Plan a community event.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- F. TASK SEARCH AND FILTERING -->
+        <section id="search-tasks" aria-labelledby="search-heading">
+            <h2 id="search-heading">Search and Filter Tasks</h2>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="search-name">Search by task name:</label><br>
+                    <input type="search" id="search-name" name="search-name"
+                           placeholder="Enter a task name">
+                </p>
+
+                <p>
+                    <label for="search-category">Filter by category:</label><br>
+                    <select id="search-category" name="search-category">
+                        <option value="">All categories</option>
+                        <option value="personal">Personal</option>
+                        <option value="education">Education</option>
+                        <option value="work">Work</option>
+                        <option value="health">Health</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="search-status">Filter by status:</label><br>
+                    <select id="search-status" name="search-status">
+                        <option value="">All statuses</option>
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </p>
+
+                <button type="submit">Search Tasks</button>
+            </form>
+            <p><strong>Note:</strong> These search and filter controls are HTML only.
+               They will not filter the sample tasks until JavaScript is added.</p>
+        </section>
+
+        <hr>
+
+        <!-- G. ABOUT SECTION -->
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About TaskFlow</h2>
+            <p>TaskFlow is a simple personal task manager designed to help users
+               organize activities, track progress, and remember due dates.</p>
+        </section>
+
+    </main>
+
+    <!-- G. FOOTER -->
+    <footer>
+        <h2>TaskFlow</h2>
+        <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+        <p>Developer: Your Name</p>
+        <p>Contact: <a href="mailto:you@example.com">you@example.com</a></p>
+    </footer>
+
+</body>
+</html>
